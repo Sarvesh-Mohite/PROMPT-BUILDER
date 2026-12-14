@@ -1,0 +1,3258 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "key": "n",
+      "title": "Number of images",
+      "subtitle": "Image 1 uses your full setup. Extra images only change pose, expression and camera angle.",
+      "emoji": "🖼️",
+      "order": 1,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "ph",
+      "title": "Photo type",
+      "subtitle": "What kind of shoot is this?",
+      "emoji": "📸",
+      "order": 2,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "eth",
+      "title": "Ethnicity",
+      "subtitle": "Who is the model?",
+      "emoji": "🌍",
+      "order": 3,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "age",
+      "title": "Age",
+      "subtitle": "Adult models only.",
+      "emoji": "🎂",
+      "order": 4,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "skin",
+      "title": "Skin tone",
+      "subtitle": "Natural complexion.",
+      "emoji": "🤎",
+      "order": 5,
+      "previewLayer": "body",
+      "visible": true
+    },
+    {
+      "key": "body",
+      "title": "Body type",
+      "subtitle": "Overall build.",
+      "emoji": "🧍",
+      "order": 6,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "face",
+      "title": "Face shape",
+      "subtitle": "Pick a face.",
+      "emoji": "🙂",
+      "order": 7,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "eyes",
+      "title": "Eye style",
+      "subtitle": "Colour or shape of the eyes.",
+      "emoji": "👁️",
+      "order": 8,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "hs",
+      "title": "Hairstyle",
+      "subtitle": "Length and style.",
+      "emoji": "💇",
+      "order": 9,
+      "previewLayer": "hair",
+      "visible": true
+    },
+    {
+      "key": "hc",
+      "title": "Hair colour",
+      "subtitle": "Shade of the hair.",
+      "emoji": "🌈",
+      "order": 10,
+      "previewLayer": "variant:hs",
+      "visible": true
+    },
+    {
+      "key": "mk",
+      "title": "Makeup",
+      "subtitle": "Overall look.",
+      "emoji": "💄",
+      "order": 11,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "exp",
+      "title": "Expression",
+      "subtitle": "Look on her face.",
+      "emoji": "😊",
+      "order": 12,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "cat",
+      "title": "Outfit type",
+      "subtitle": "Pick a category first. Later steps will match it.",
+      "emoji": "👗",
+      "order": 13,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "out",
+      "title": "Outfit",
+      "subtitle": "What is she wearing?",
+      "emoji": "✨",
+      "order": 14,
+      "previewLayer": "innerwear_or_clothing",
+      "visible": true
+    },
+    {
+      "key": "oc",
+      "title": "Outfit colour",
+      "subtitle": "Main shade.",
+      "emoji": "🌸",
+      "order": 15,
+      "previewLayer": "variant:out",
+      "visible": true
+    },
+    {
+      "key": "top",
+      "title": "Top",
+      "subtitle": "Mix and match: choose the top.",
+      "emoji": "👚",
+      "order": 16,
+      "previewLayer": "clothing",
+      "visible": true
+    },
+    {
+      "key": "topc",
+      "title": "Top colour",
+      "subtitle": "Colour of the top.",
+      "emoji": "🎨",
+      "order": 17,
+      "previewLayer": "variant:top",
+      "visible": true
+    },
+    {
+      "key": "bot",
+      "title": "Bottom",
+      "subtitle": "Mix and match: choose the bottom.",
+      "emoji": "🩳",
+      "order": 18,
+      "previewLayer": "clothing",
+      "visible": true
+    },
+    {
+      "key": "botc",
+      "title": "Bottom colour",
+      "subtitle": "Colour of the bottom.",
+      "emoji": "🎨",
+      "order": 19,
+      "previewLayer": "variant:bot",
+      "visible": true
+    },
+    {
+      "key": "fab",
+      "title": "Fabric",
+      "subtitle": "Material of the outfit.",
+      "emoji": "🧵",
+      "order": 20,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "acc",
+      "title": "Accessories",
+      "subtitle": "Jewellery and extras.",
+      "emoji": "💎",
+      "order": 21,
+      "previewLayer": "accessory",
+      "visible": true
+    },
+    {
+      "key": "shoe",
+      "title": "Footwear",
+      "subtitle": "Shows best in full-body framing.",
+      "emoji": "👠",
+      "order": 22,
+      "previewLayer": "accessory",
+      "visible": true
+    },
+    {
+      "key": "pose",
+      "title": "Pose",
+      "subtitle": "Front angle, bold or soft.",
+      "emoji": "💃",
+      "order": 23,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "ang",
+      "title": "Camera angle",
+      "subtitle": "Where the camera sits.",
+      "emoji": "🎥",
+      "order": 24,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "bg",
+      "title": "Background",
+      "subtitle": "Where is she?",
+      "emoji": "🏝️",
+      "order": 25,
+      "previewLayer": "background",
+      "visible": true
+    },
+    {
+      "key": "lt",
+      "title": "Lighting",
+      "subtitle": "Mood of the light.",
+      "emoji": "💡",
+      "order": 26,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "sty",
+      "title": "Finishing style",
+      "subtitle": "Overall look of the photo.",
+      "emoji": "🎞️",
+      "order": 27,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "ln",
+      "title": "Lens",
+      "subtitle": "Camera and depth of field.",
+      "emoji": "🔭",
+      "order": 28,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "fr",
+      "title": "Framing",
+      "subtitle": "How much of her is in the shot.",
+      "emoji": "🖼️",
+      "order": 29,
+      "previewLayer": "none",
+      "visible": true
+    },
+    {
+      "key": "ar",
+      "title": "Aspect ratio",
+      "subtitle": "Shape of the image.",
+      "emoji": "📐",
+      "order": 30,
+      "previewLayer": "none",
+      "visible": true
+    }
+  ],
+  "options": [
+    {
+      "sectionKey": "n",
+      "id": "o1",
+      "label": "1 image",
+      "promptText": "1"
+    },
+    {
+      "sectionKey": "n",
+      "id": "o2",
+      "label": "2 images",
+      "promptText": "2"
+    },
+    {
+      "sectionKey": "n",
+      "id": "o3",
+      "label": "3 images",
+      "promptText": "3"
+    },
+    {
+      "sectionKey": "n",
+      "id": "o4",
+      "label": "4 images",
+      "promptText": "4"
+    },
+    {
+      "sectionKey": "ph",
+      "id": "o1",
+      "label": "Fashion editorial",
+      "promptText": "fashion editorial photograph"
+    },
+    {
+      "sectionKey": "ph",
+      "id": "o2",
+      "label": "Lingerie catalog",
+      "promptText": "professional lingerie catalog photograph"
+    },
+    {
+      "sectionKey": "ph",
+      "id": "o3",
+      "label": "Magazine cover",
+      "promptText": "glamorous magazine cover photograph, no masthead"
+    },
+    {
+      "sectionKey": "ph",
+      "id": "o4",
+      "label": "E-commerce product",
+      "promptText": "clean e-commerce product photograph"
+    },
+    {
+      "sectionKey": "ph",
+      "id": "o5",
+      "label": "Lookbook",
+      "promptText": "lifestyle lookbook photograph"
+    },
+    {
+      "sectionKey": "ph",
+      "id": "o6",
+      "label": "Luxury campaign",
+      "promptText": "luxury brand campaign photograph"
+    },
+    {
+      "sectionKey": "ph",
+      "id": "o7",
+      "label": "Street style",
+      "promptText": "candid street style photograph"
+    },
+    {
+      "sectionKey": "ph",
+      "id": "o8",
+      "label": "Beauty portrait",
+      "promptText": "high-end beauty portrait"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o1",
+      "label": "Korean",
+      "promptText": "Korean"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o2",
+      "label": "Japanese",
+      "promptText": "Japanese"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o3",
+      "label": "Chinese",
+      "promptText": "Chinese"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o4",
+      "label": "Indian",
+      "promptText": "Indian"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o5",
+      "label": "Thai",
+      "promptText": "Thai"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o6",
+      "label": "Filipina",
+      "promptText": "Filipina"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o7",
+      "label": "Australian",
+      "promptText": "Australian"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o8",
+      "label": "American",
+      "promptText": "American"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o9",
+      "label": "British",
+      "promptText": "British"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o10",
+      "label": "French",
+      "promptText": "French"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o11",
+      "label": "Italian",
+      "promptText": "Italian"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o12",
+      "label": "Brazilian",
+      "promptText": "Brazilian"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o13",
+      "label": "Latina",
+      "promptText": "Latina"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o14",
+      "label": "African",
+      "promptText": "African"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o15",
+      "label": "Middle Eastern",
+      "promptText": "Middle Eastern"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o16",
+      "label": "Slavic",
+      "promptText": "Slavic"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o17",
+      "label": "Vietnamese",
+      "promptText": "Vietnamese"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o18",
+      "label": "Indonesian",
+      "promptText": "Indonesian"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o19",
+      "label": "Mexican",
+      "promptText": "Mexican"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o20",
+      "label": "Russian",
+      "promptText": "Russian"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o21",
+      "label": "German",
+      "promptText": "German"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o22",
+      "label": "Spanish",
+      "promptText": "Spanish"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o23",
+      "label": "Turkish",
+      "promptText": "Turkish"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o24",
+      "label": "Persian",
+      "promptText": "Persian"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o25",
+      "label": "Nigerian",
+      "promptText": "Nigerian"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o26",
+      "label": "Ethiopian",
+      "promptText": "Ethiopian"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o27",
+      "label": "Canadian",
+      "promptText": "Canadian"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o28",
+      "label": "Swedish",
+      "promptText": "Swedish"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o29",
+      "label": "Greek",
+      "promptText": "Greek"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o30",
+      "label": "Mongolian",
+      "promptText": "Mongolian"
+    },
+    {
+      "sectionKey": "eth",
+      "id": "o31",
+      "label": "Mixed heritage",
+      "promptText": "Mixed heritage"
+    },
+    {
+      "sectionKey": "age",
+      "id": "o1",
+      "label": "early 20s",
+      "promptText": "early 20s"
+    },
+    {
+      "sectionKey": "age",
+      "id": "o2",
+      "label": "mid 20s",
+      "promptText": "mid 20s"
+    },
+    {
+      "sectionKey": "age",
+      "id": "o3",
+      "label": "late 20s",
+      "promptText": "late 20s"
+    },
+    {
+      "sectionKey": "age",
+      "id": "o4",
+      "label": "early 30s",
+      "promptText": "early 30s"
+    },
+    {
+      "sectionKey": "age",
+      "id": "o5",
+      "label": "mid 30s",
+      "promptText": "mid 30s"
+    },
+    {
+      "sectionKey": "age",
+      "id": "o6",
+      "label": "late 30s",
+      "promptText": "late 30s"
+    },
+    {
+      "sectionKey": "skin",
+      "id": "o1",
+      "label": "Fair",
+      "promptText": "fair porcelain skin"
+    },
+    {
+      "sectionKey": "skin",
+      "id": "o2",
+      "label": "Light neutral",
+      "promptText": "light skin with neutral undertones"
+    },
+    {
+      "sectionKey": "skin",
+      "id": "o3",
+      "label": "Warm beige",
+      "promptText": "warm beige skin"
+    },
+    {
+      "sectionKey": "skin",
+      "id": "o4",
+      "label": "Golden tan",
+      "promptText": "sun-kissed golden tan skin"
+    },
+    {
+      "sectionKey": "skin",
+      "id": "o5",
+      "label": "Olive",
+      "promptText": "olive skin"
+    },
+    {
+      "sectionKey": "skin",
+      "id": "o6",
+      "label": "Medium brown",
+      "promptText": "medium brown skin"
+    },
+    {
+      "sectionKey": "skin",
+      "id": "o7",
+      "label": "Deep brown",
+      "promptText": "deep rich brown skin"
+    },
+    {
+      "sectionKey": "body",
+      "id": "o1",
+      "label": "Slim and lean",
+      "promptText": "slim, lean build, slender hips and long slim legs"
+    },
+    {
+      "sectionKey": "body",
+      "id": "o2",
+      "label": "Athletic",
+      "promptText": "athletic toned build with defined waist"
+    },
+    {
+      "sectionKey": "body",
+      "id": "o3",
+      "label": "Curvy",
+      "promptText": "curvy hourglass figure"
+    },
+    {
+      "sectionKey": "body",
+      "id": "o4",
+      "label": "Petite",
+      "promptText": "petite slim frame"
+    },
+    {
+      "sectionKey": "body",
+      "id": "o5",
+      "label": "Tall and model-like",
+      "promptText": "tall model build with long legs"
+    },
+    {
+      "sectionKey": "body",
+      "id": "o6",
+      "label": "Slim hourglass",
+      "promptText": "slim hourglass figure with a defined waist"
+    },
+    {
+      "sectionKey": "body",
+      "id": "o7",
+      "label": "Soft and full-figured",
+      "promptText": "soft full-figured build"
+    },
+    {
+      "sectionKey": "body",
+      "id": "o8",
+      "label": "Toned and strong",
+      "promptText": "strong toned build with defined shoulders"
+    },
+    {
+      "sectionKey": "body",
+      "id": "o9",
+      "label": "Willowy",
+      "promptText": "willowy build with narrow shoulders and long limbs"
+    },
+    {
+      "sectionKey": "face",
+      "id": "o1",
+      "label": "Oval",
+      "promptText": "oval face, almond eyes"
+    },
+    {
+      "sectionKey": "face",
+      "id": "o2",
+      "label": "Heart",
+      "promptText": "heart-shaped face, doe eyes"
+    },
+    {
+      "sectionKey": "face",
+      "id": "o3",
+      "label": "Diamond",
+      "promptText": "diamond-shaped face with high cheekbones, bright eyes"
+    },
+    {
+      "sectionKey": "face",
+      "id": "o4",
+      "label": "Round",
+      "promptText": "round face, crescent eyes, soft cheeks"
+    },
+    {
+      "sectionKey": "face",
+      "id": "o5",
+      "label": "Sharp jawline",
+      "promptText": "sharp jawline, upturned eyes"
+    },
+    {
+      "sectionKey": "face",
+      "id": "o6",
+      "label": "Long",
+      "promptText": "long oval face, hooded eyes"
+    },
+    {
+      "sectionKey": "face",
+      "id": "o7",
+      "label": "Square",
+      "promptText": "soft square jawline, strong brows"
+    },
+    {
+      "sectionKey": "face",
+      "id": "o8",
+      "label": "Soft V-shape",
+      "promptText": "delicate V-shaped face with a small chin"
+    },
+    {
+      "sectionKey": "face",
+      "id": "o9",
+      "label": "With dimples",
+      "promptText": "soft round face with dimples"
+    },
+    {
+      "sectionKey": "face",
+      "id": "o10",
+      "label": "With freckles",
+      "promptText": "oval face with light freckles"
+    },
+    {
+      "sectionKey": "face",
+      "id": "o11",
+      "label": "With beauty mark",
+      "promptText": "oval face with a small beauty mark"
+    },
+    {
+      "sectionKey": "eyes",
+      "id": "o1",
+      "label": "Dark brown",
+      "promptText": "Dark brown"
+    },
+    {
+      "sectionKey": "eyes",
+      "id": "o2",
+      "label": "Light brown",
+      "promptText": "Light brown"
+    },
+    {
+      "sectionKey": "eyes",
+      "id": "o3",
+      "label": "Hazel",
+      "promptText": "Hazel"
+    },
+    {
+      "sectionKey": "eyes",
+      "id": "o4",
+      "label": "Green",
+      "promptText": "Green"
+    },
+    {
+      "sectionKey": "eyes",
+      "id": "o5",
+      "label": "Blue",
+      "promptText": "Blue"
+    },
+    {
+      "sectionKey": "eyes",
+      "id": "o6",
+      "label": "Grey",
+      "promptText": "Grey"
+    },
+    {
+      "sectionKey": "eyes",
+      "id": "o7",
+      "label": "Monolid",
+      "promptText": "Monolid"
+    },
+    {
+      "sectionKey": "eyes",
+      "id": "o8",
+      "label": "Double-lid",
+      "promptText": "Double-lid"
+    },
+    {
+      "sectionKey": "eyes",
+      "id": "o9",
+      "label": "Cat eyes",
+      "promptText": "Cat eyes"
+    },
+    {
+      "sectionKey": "eyes",
+      "id": "o10",
+      "label": "Doe eyes",
+      "promptText": "Doe eyes"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o1",
+      "label": "Long straight",
+      "promptText": "long sleek straight hair with a center part"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o2",
+      "label": "Long wavy",
+      "promptText": "long glossy wavy hair in soft waves"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o3",
+      "label": "Beach waves",
+      "promptText": "loose windswept beach waves"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o4",
+      "label": "Medium layered",
+      "promptText": "shoulder-length layered hair"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o5",
+      "label": "Bob",
+      "promptText": "a sleek chin-length bob"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o6",
+      "label": "Pixie",
+      "promptText": "a short textured pixie cut"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o7",
+      "label": "High ponytail",
+      "promptText": "a sleek high ponytail"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o8",
+      "label": "Low bun",
+      "promptText": "a sleek low bun"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o9",
+      "label": "Braids",
+      "promptText": "a thick side braid"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o10",
+      "label": "Curls",
+      "promptText": "bouncy curls with curtain bangs"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o11",
+      "label": "Hollywood waves",
+      "promptText": "voluminous Hollywood waves"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o12",
+      "label": "Space buns",
+      "promptText": "two high space buns"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o13",
+      "label": "Half-up",
+      "promptText": "a half-up style with soft waves"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o14",
+      "label": "Wet-look slicked back",
+      "promptText": "wet-look slicked-back hair"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o15",
+      "label": "Messy bun",
+      "promptText": "a messy bun with face-framing strands"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o16",
+      "label": "Lob",
+      "promptText": "a blunt shoulder-length lob with straight bangs"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o17",
+      "label": "Shag",
+      "promptText": "a short textured shag cut"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o18",
+      "label": "Long layers",
+      "promptText": "very long layered hair with curtain bangs"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o19",
+      "label": "Braided crown",
+      "promptText": "a braided crown"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o20",
+      "label": "Twin braids",
+      "promptText": "two loose braids"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o21",
+      "label": "Side swept",
+      "promptText": "long hair swept to one side"
+    },
+    {
+      "sectionKey": "hs",
+      "id": "o22",
+      "label": "Low ponytail",
+      "promptText": "a sleek low ponytail"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o1",
+      "label": "jet black",
+      "promptText": "jet black"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o2",
+      "label": "dark brown",
+      "promptText": "dark brown"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o3",
+      "label": "chestnut brown",
+      "promptText": "chestnut brown"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o4",
+      "label": "honey blonde",
+      "promptText": "honey blonde"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o5",
+      "label": "platinum blonde",
+      "promptText": "platinum blonde"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o6",
+      "label": "copper red",
+      "promptText": "copper red"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o7",
+      "label": "burgundy",
+      "promptText": "burgundy"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o8",
+      "label": "silver grey",
+      "promptText": "silver grey"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o9",
+      "label": "pastel pink",
+      "promptText": "pastel pink"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o10",
+      "label": "black with violet highlights",
+      "promptText": "black with violet highlights"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o11",
+      "label": "ash brown",
+      "promptText": "ash brown"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o12",
+      "label": "caramel highlights",
+      "promptText": "caramel highlights"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o13",
+      "label": "strawberry blonde",
+      "promptText": "strawberry blonde"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o14",
+      "label": "ash blonde",
+      "promptText": "ash blonde"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o15",
+      "label": "auburn",
+      "promptText": "auburn"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o16",
+      "label": "dark chocolate",
+      "promptText": "dark chocolate"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o17",
+      "label": "blue-black",
+      "promptText": "blue-black"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o18",
+      "label": "teal ombre ends",
+      "promptText": "teal ombre ends"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o19",
+      "label": "mint green",
+      "promptText": "mint green"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o20",
+      "label": "lavender",
+      "promptText": "lavender"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o21",
+      "label": "rose gold",
+      "promptText": "rose gold"
+    },
+    {
+      "sectionKey": "hc",
+      "id": "o22",
+      "label": "white",
+      "promptText": "white"
+    },
+    {
+      "sectionKey": "mk",
+      "id": "o1",
+      "label": "Natural fresh",
+      "promptText": "natural fresh makeup with a nude lip"
+    },
+    {
+      "sectionKey": "mk",
+      "id": "o2",
+      "label": "Soft glam",
+      "promptText": "soft glam makeup with a rosy lip"
+    },
+    {
+      "sectionKey": "mk",
+      "id": "o3",
+      "label": "Bold red lip",
+      "promptText": "winged liner and a classic red lip"
+    },
+    {
+      "sectionKey": "mk",
+      "id": "o4",
+      "label": "Smoky eyes",
+      "promptText": "smoky eyes and a berry lip"
+    },
+    {
+      "sectionKey": "mk",
+      "id": "o5",
+      "label": "Bronzed glow",
+      "promptText": "bronzed glowing makeup with a peachy lip"
+    },
+    {
+      "sectionKey": "mk",
+      "id": "o6",
+      "label": "Dewy glass skin",
+      "promptText": "dewy glass-skin makeup with a soft peach lip tint"
+    },
+    {
+      "sectionKey": "mk",
+      "id": "o7",
+      "label": "Winged liner, nude lip",
+      "promptText": "classic winged liner and a nude lip"
+    },
+    {
+      "sectionKey": "mk",
+      "id": "o8",
+      "label": "Golden shimmer",
+      "promptText": "golden shimmer eyeshadow and glossy lips"
+    },
+    {
+      "sectionKey": "mk",
+      "id": "o9",
+      "label": "Matte minimal",
+      "promptText": "matte minimal makeup with a rosy lip"
+    },
+    {
+      "sectionKey": "mk",
+      "id": "o10",
+      "label": "Gradient lip",
+      "promptText": "Korean gradient lip and soft blush"
+    },
+    {
+      "sectionKey": "mk",
+      "id": "o11",
+      "label": "Graphic liner",
+      "promptText": "bold graphic liner and a nude lip"
+    },
+    {
+      "sectionKey": "mk",
+      "id": "o12",
+      "label": "Pink blush",
+      "promptText": "soft pink blush and glossy lips"
+    },
+    {
+      "sectionKey": "exp",
+      "id": "o1",
+      "label": "Soft smile",
+      "promptText": "soft confident smile"
+    },
+    {
+      "sectionKey": "exp",
+      "id": "o2",
+      "label": "Bright smile",
+      "promptText": "bright radiant smile"
+    },
+    {
+      "sectionKey": "exp",
+      "id": "o3",
+      "label": "Sultry",
+      "promptText": "sultry direct gaze"
+    },
+    {
+      "sectionKey": "exp",
+      "id": "o4",
+      "label": "Fierce",
+      "promptText": "fierce intense gaze"
+    },
+    {
+      "sectionKey": "exp",
+      "id": "o5",
+      "label": "Serene",
+      "promptText": "calm serene expression"
+    },
+    {
+      "sectionKey": "exp",
+      "id": "o6",
+      "label": "Playful",
+      "promptText": "playful smirk"
+    },
+    {
+      "sectionKey": "exp",
+      "id": "o7",
+      "label": "Laughing",
+      "promptText": "candid laughing expression"
+    },
+    {
+      "sectionKey": "exp",
+      "id": "o8",
+      "label": "Mysterious",
+      "promptText": "mysterious chin-down gaze"
+    },
+    {
+      "sectionKey": "exp",
+      "id": "o9",
+      "label": "Elegant",
+      "promptText": "poised elegant expression"
+    },
+    {
+      "sectionKey": "cat",
+      "id": "o1",
+      "label": "Lingerie and sleepwear",
+      "promptText": "lingerie"
+    },
+    {
+      "sectionKey": "cat",
+      "id": "o2",
+      "label": "Swimwear",
+      "promptText": "swim"
+    },
+    {
+      "sectionKey": "cat",
+      "id": "o3",
+      "label": "Dresses",
+      "promptText": "dress"
+    },
+    {
+      "sectionKey": "cat",
+      "id": "o4",
+      "label": "Gowns",
+      "promptText": "gown"
+    },
+    {
+      "sectionKey": "cat",
+      "id": "o5",
+      "label": "Tops and skirts",
+      "promptText": "sets"
+    },
+    {
+      "sectionKey": "cat",
+      "id": "o6",
+      "label": "Activewear",
+      "promptText": "active"
+    },
+    {
+      "sectionKey": "cat",
+      "id": "o7",
+      "label": "Costumes and themes",
+      "promptText": "costume"
+    },
+    {
+      "sectionKey": "cat",
+      "id": "o8",
+      "label": "Traditional-inspired",
+      "promptText": "trad"
+    },
+    {
+      "sectionKey": "cat",
+      "id": "o9",
+      "label": "Indian wear",
+      "promptText": "indian"
+    },
+    {
+      "sectionKey": "cat",
+      "id": "o10",
+      "label": "Western wear",
+      "promptText": "western"
+    },
+    {
+      "sectionKey": "cat",
+      "id": "o11",
+      "label": "Mix and match (top + bottom)",
+      "promptText": "mix"
+    },
+    {
+      "id": "out_lingerie_0",
+      "sectionKey": "out",
+      "label": "Lace lingerie set",
+      "promptText": "a lace balconette bra and matching lace hipster briefs",
+      "group": "lingerie"
+    },
+    {
+      "id": "out_lingerie_1",
+      "sectionKey": "out",
+      "label": "Silk robe",
+      "promptText": "a short silk robe over matching lingerie",
+      "group": "lingerie"
+    },
+    {
+      "id": "out_lingerie_2",
+      "sectionKey": "out",
+      "label": "Pyjama set",
+      "promptText": "a satin pyjama set with piping",
+      "group": "lingerie"
+    },
+    {
+      "id": "out_lingerie_3",
+      "sectionKey": "out",
+      "label": "Tube top set",
+      "promptText": "a strapless tube top with matching briefs",
+      "group": "lingerie"
+    },
+    {
+      "id": "out_lingerie_4",
+      "sectionKey": "out",
+      "label": "Bralette + briefs",
+      "promptText": "a lace bralette with matching high-waist briefs",
+      "group": "lingerie"
+    },
+    {
+      "id": "out_lingerie_5",
+      "sectionKey": "out",
+      "label": "Lace bodysuit",
+      "promptText": "a lace plunge bodysuit",
+      "group": "lingerie"
+    },
+    {
+      "id": "out_lingerie_6",
+      "sectionKey": "out",
+      "label": "Corset lingerie set",
+      "promptText": "a lace corset-style bra top with matching briefs",
+      "group": "lingerie"
+    },
+    {
+      "id": "out_lingerie_7",
+      "sectionKey": "out",
+      "label": "Babydoll set",
+      "promptText": "a sheer babydoll nightie with matching briefs",
+      "group": "lingerie"
+    },
+    {
+      "id": "out_swim_0",
+      "sectionKey": "out",
+      "label": "Two-piece bikini",
+      "promptText": "a stylish two-piece bikini with a triangle top and matching bottoms",
+      "group": "swim"
+    },
+    {
+      "id": "out_swim_1",
+      "sectionKey": "out",
+      "label": "One-piece swimsuit",
+      "promptText": "a stylish high-leg one-piece swimsuit with a plunging neckline",
+      "group": "swim"
+    },
+    {
+      "id": "out_swim_2",
+      "sectionKey": "out",
+      "label": "Halter bikini",
+      "promptText": "a halter-neck bikini top with matching high-cut bottoms",
+      "group": "swim"
+    },
+    {
+      "id": "out_swim_3",
+      "sectionKey": "out",
+      "label": "Bandeau bikini",
+      "promptText": "a bandeau bikini top with matching bottoms",
+      "group": "swim"
+    },
+    {
+      "id": "out_swim_4",
+      "sectionKey": "out",
+      "label": "High-waisted bikini",
+      "promptText": "a retro underwire bikini top with high-waisted bottoms",
+      "group": "swim"
+    },
+    {
+      "id": "out_swim_5",
+      "sectionKey": "out",
+      "label": "String bikini",
+      "promptText": "a string bikini with gold ring accents",
+      "group": "swim"
+    },
+    {
+      "id": "out_swim_6",
+      "sectionKey": "out",
+      "label": "Bikini + sarong",
+      "promptText": "a bikini with a sheer sarong tied at the hip",
+      "group": "swim"
+    },
+    {
+      "id": "out_swim_7",
+      "sectionKey": "out",
+      "label": "Bikini + sheer cover-up",
+      "promptText": "a bikini under a sheer flowing beach cover-up",
+      "group": "swim"
+    },
+    {
+      "id": "out_dress_0",
+      "sectionKey": "out",
+      "label": "Satin slip dress",
+      "promptText": "a satin slip mini dress with thin straps",
+      "group": "dress"
+    },
+    {
+      "id": "out_dress_1",
+      "sectionKey": "out",
+      "label": "Nightclub dress",
+      "promptText": "a bodycon sequin nightclub mini dress",
+      "group": "dress"
+    },
+    {
+      "id": "out_dress_2",
+      "sectionKey": "out",
+      "label": "Halter mini dress",
+      "promptText": "a halter mini dress with a plunging neckline and flared skirt",
+      "group": "dress"
+    },
+    {
+      "id": "out_dress_3",
+      "sectionKey": "out",
+      "label": "Blazer dress",
+      "promptText": "a fitted double-breasted blazer mini dress",
+      "group": "dress"
+    },
+    {
+      "id": "out_dress_4",
+      "sectionKey": "out",
+      "label": "Sundress",
+      "promptText": "a flowing summer sundress with thin straps",
+      "group": "dress"
+    },
+    {
+      "id": "out_dress_5",
+      "sectionKey": "out",
+      "label": "Bodycon mini dress",
+      "promptText": "a fitted bodycon mini dress",
+      "group": "dress"
+    },
+    {
+      "id": "out_dress_6",
+      "sectionKey": "out",
+      "label": "Wrap dress",
+      "promptText": "a wrap mini dress with a tie at the waist",
+      "group": "dress"
+    },
+    {
+      "id": "out_dress_7",
+      "sectionKey": "out",
+      "label": "Floral midi dress",
+      "promptText": "a floral midi dress with a fitted waist",
+      "group": "dress"
+    },
+    {
+      "id": "out_gown_0",
+      "sectionKey": "out",
+      "label": "Luxury gala gown",
+      "promptText": "a floor-length luxury gala gown with a fitted bodice",
+      "group": "gown"
+    },
+    {
+      "id": "out_gown_1",
+      "sectionKey": "out",
+      "label": "Mermaid gown",
+      "promptText": "a floor-length mermaid gown with a sculpted sweetheart bodice and a train",
+      "group": "gown"
+    },
+    {
+      "id": "out_gown_2",
+      "sectionKey": "out",
+      "label": "Ball gown",
+      "promptText": "an off-shoulder ball gown with a full skirt",
+      "group": "gown"
+    },
+    {
+      "id": "out_gown_3",
+      "sectionKey": "out",
+      "label": "One-shoulder gown",
+      "promptText": "a one-shoulder column gown with a thigh-high slit",
+      "group": "gown"
+    },
+    {
+      "id": "out_gown_4",
+      "sectionKey": "out",
+      "label": "Velvet evening gown",
+      "promptText": "a velvet evening gown with a deep neckline",
+      "group": "gown"
+    },
+    {
+      "id": "out_gown_5",
+      "sectionKey": "out",
+      "label": "Sequin evening gown",
+      "promptText": "a sequin evening gown with long sleeves",
+      "group": "gown"
+    },
+    {
+      "id": "out_sets_0",
+      "sectionKey": "out",
+      "label": "Crop top + mini skirt",
+      "promptText": "a fitted crop top with a high-waisted pleated mini skirt",
+      "group": "sets"
+    },
+    {
+      "id": "out_sets_1",
+      "sectionKey": "out",
+      "label": "Corset top + skirt",
+      "promptText": "a boned corset top with a matching mini skirt",
+      "group": "sets"
+    },
+    {
+      "id": "out_sets_2",
+      "sectionKey": "out",
+      "label": "Corset + skirt set",
+      "promptText": "a boned corset top with a matching satin skirt",
+      "group": "sets"
+    },
+    {
+      "id": "out_sets_3",
+      "sectionKey": "out",
+      "label": "Wrap top + slit skirt",
+      "promptText": "a cropped wrap top with a fitted slit mini skirt",
+      "group": "sets"
+    },
+    {
+      "id": "out_active_0",
+      "sectionKey": "out",
+      "label": "Athleisure set",
+      "promptText": "a fitted sports bra with high-waisted leggings",
+      "group": "active"
+    },
+    {
+      "id": "out_active_1",
+      "sectionKey": "out",
+      "label": "Tennis set",
+      "promptText": "a fitted tennis top with a pleated tennis skirt",
+      "group": "active"
+    },
+    {
+      "id": "out_active_2",
+      "sectionKey": "out",
+      "label": "Yoga set",
+      "promptText": "a fitted yoga crop top with high-waisted leggings",
+      "group": "active"
+    },
+    {
+      "id": "out_active_3",
+      "sectionKey": "out",
+      "label": "Cycling shorts set",
+      "promptText": "a cropped zip top with biker shorts",
+      "group": "active"
+    },
+    {
+      "id": "out_costume_0",
+      "sectionKey": "out",
+      "label": "Superhero costume",
+      "promptText": "an original fitted superhero costume with armor panels",
+      "group": "costume"
+    },
+    {
+      "id": "out_costume_1",
+      "sectionKey": "out",
+      "label": "Christmas outfit",
+      "promptText": "a festive velvet mini dress with white faux-fur trim",
+      "group": "costume"
+    },
+    {
+      "id": "out_costume_2",
+      "sectionKey": "out",
+      "label": "Sailor-style set",
+      "promptText": "a sailor-collar blouse with a pleated mini skirt and bow",
+      "group": "costume"
+    },
+    {
+      "id": "out_trad_0",
+      "sectionKey": "out",
+      "label": "Qipao dress",
+      "promptText": "a modern qipao-inspired mini dress with a mandarin collar",
+      "group": "trad"
+    },
+    {
+      "id": "out_trad_1",
+      "sectionKey": "out",
+      "label": "Saree-inspired",
+      "promptText": "a modern saree-inspired drape with a fitted blouse",
+      "group": "trad"
+    },
+    {
+      "id": "out_trad_2",
+      "sectionKey": "out",
+      "label": "Hanbok-inspired",
+      "promptText": "a modern hanbok-inspired short jeogori top with a full skirt",
+      "group": "trad"
+    },
+    {
+      "id": "out_indian_0",
+      "sectionKey": "out",
+      "label": "Kurti + plazo",
+      "promptText": "a fitted embroidered kurti with wide-leg palazzo pants",
+      "group": "indian"
+    },
+    {
+      "id": "out_indian_1",
+      "sectionKey": "out",
+      "label": "Short kurti + jeans",
+      "promptText": "a short embroidered kurti with high-waisted jeans",
+      "group": "indian"
+    },
+    {
+      "id": "out_indian_2",
+      "sectionKey": "out",
+      "label": "Anarkali suit",
+      "promptText": "a floor-length Anarkali suit with a flared skirt and a sheer dupatta",
+      "group": "indian"
+    },
+    {
+      "id": "out_indian_3",
+      "sectionKey": "out",
+      "label": "Saree",
+      "promptText": "an elegant saree with a fitted blouse and the pallu draped over one shoulder",
+      "group": "indian"
+    },
+    {
+      "id": "out_indian_4",
+      "sectionKey": "out",
+      "label": "Lehenga choli",
+      "promptText": "a flared embroidered lehenga skirt with a cropped choli blouse and a sheer dupatta",
+      "group": "indian"
+    },
+    {
+      "id": "out_western_0",
+      "sectionKey": "out",
+      "label": "Jumpsuit",
+      "promptText": "a tailored wide-leg jumpsuit with a plunging neckline",
+      "group": "western"
+    },
+    {
+      "id": "out_western_1",
+      "sectionKey": "out",
+      "label": "Romper",
+      "promptText": "a fitted romper with thin straps",
+      "group": "western"
+    },
+    {
+      "id": "out_western_2",
+      "sectionKey": "out",
+      "label": "Maxi dress",
+      "promptText": "a flowing maxi dress with a thigh-high slit",
+      "group": "western"
+    },
+    {
+      "id": "out_western_3",
+      "sectionKey": "out",
+      "label": "Skater dress",
+      "promptText": "a flared skater mini dress",
+      "group": "western"
+    },
+    {
+      "id": "out_western_4",
+      "sectionKey": "out",
+      "label": "Pantsuit",
+      "promptText": "a tailored double-breasted pantsuit worn with a lace camisole",
+      "group": "western"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o1",
+      "label": "black",
+      "promptText": "black"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o2",
+      "label": "white",
+      "promptText": "white"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o3",
+      "label": "classic red",
+      "promptText": "classic red"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o4",
+      "label": "navy blue",
+      "promptText": "navy blue"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o5",
+      "label": "emerald green",
+      "promptText": "emerald green"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o6",
+      "label": "burgundy",
+      "promptText": "burgundy"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o7",
+      "label": "blush pink",
+      "promptText": "blush pink"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o8",
+      "label": "cobalt blue",
+      "promptText": "cobalt blue"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o9",
+      "label": "champagne gold",
+      "promptText": "champagne gold"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o10",
+      "label": "lavender",
+      "promptText": "lavender"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o11",
+      "label": "silver",
+      "promptText": "silver"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o12",
+      "label": "black and gold",
+      "promptText": "black and gold"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o13",
+      "label": "coral",
+      "promptText": "coral"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o14",
+      "label": "deep plum",
+      "promptText": "deep plum"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o15",
+      "label": "dusty rose",
+      "promptText": "dusty rose"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o16",
+      "label": "forest green",
+      "promptText": "forest green"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o17",
+      "label": "teal",
+      "promptText": "teal"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o18",
+      "label": "sapphire blue",
+      "promptText": "sapphire blue"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o19",
+      "label": "mustard yellow",
+      "promptText": "mustard yellow"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o20",
+      "label": "sage green",
+      "promptText": "sage green"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o21",
+      "label": "ivory",
+      "promptText": "ivory"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o22",
+      "label": "chocolate brown",
+      "promptText": "chocolate brown"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o23",
+      "label": "oxblood",
+      "promptText": "oxblood"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o24",
+      "label": "midnight black",
+      "promptText": "midnight black"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o25",
+      "label": "powder blue",
+      "promptText": "powder blue"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o26",
+      "label": "hot pink",
+      "promptText": "hot pink"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o27",
+      "label": "orange",
+      "promptText": "orange"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o28",
+      "label": "blue and white floral",
+      "promptText": "blue and white floral"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o29",
+      "label": "black and red",
+      "promptText": "black and red"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o30",
+      "label": "navy and white",
+      "promptText": "navy and white"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o31",
+      "label": "pastel pink and lavender",
+      "promptText": "pastel pink and lavender"
+    },
+    {
+      "sectionKey": "oc",
+      "id": "o32",
+      "label": "turquoise",
+      "promptText": "turquoise"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o1",
+      "label": "Tennis top",
+      "promptText": "a fitted sporty tennis crop top"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o2",
+      "label": "Crop top",
+      "promptText": "a fitted crop top"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o3",
+      "label": "Tube top",
+      "promptText": "a strapless tube top"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o4",
+      "label": "Halter top",
+      "promptText": "a cropped halter top with crisscross straps"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o5",
+      "label": "Corset top",
+      "promptText": "a boned corset top"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o6",
+      "label": "Wrap top",
+      "promptText": "a cropped wrap top with a side tie"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o7",
+      "label": "Cami top",
+      "promptText": "a satin cami crop top"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o8",
+      "label": "Bralette",
+      "promptText": "a triangle bralette"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o9",
+      "label": "Lace bralette",
+      "promptText": "a lace bralette with scalloped edges"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o10",
+      "label": "Sports bra",
+      "promptText": "a fitted sports bra"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o11",
+      "label": "Bikini top",
+      "promptText": "a triangle bikini top"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o12",
+      "label": "Sheer mesh top",
+      "promptText": "a sheer mesh top with long sleeves"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o13",
+      "label": "Short kurti",
+      "promptText": "a short embroidered kurti top"
+    },
+    {
+      "sectionKey": "top",
+      "id": "o14",
+      "label": "Choli blouse",
+      "promptText": "a cropped embroidered choli blouse"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o1",
+      "label": "black",
+      "promptText": "black"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o2",
+      "label": "white",
+      "promptText": "white"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o3",
+      "label": "classic red",
+      "promptText": "classic red"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o4",
+      "label": "navy blue",
+      "promptText": "navy blue"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o5",
+      "label": "emerald green",
+      "promptText": "emerald green"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o6",
+      "label": "burgundy",
+      "promptText": "burgundy"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o7",
+      "label": "blush pink",
+      "promptText": "blush pink"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o8",
+      "label": "cobalt blue",
+      "promptText": "cobalt blue"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o9",
+      "label": "champagne gold",
+      "promptText": "champagne gold"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o10",
+      "label": "lavender",
+      "promptText": "lavender"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o11",
+      "label": "silver",
+      "promptText": "silver"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o12",
+      "label": "black and gold",
+      "promptText": "black and gold"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o13",
+      "label": "coral",
+      "promptText": "coral"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o14",
+      "label": "deep plum",
+      "promptText": "deep plum"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o15",
+      "label": "dusty rose",
+      "promptText": "dusty rose"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o16",
+      "label": "forest green",
+      "promptText": "forest green"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o17",
+      "label": "teal",
+      "promptText": "teal"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o18",
+      "label": "sapphire blue",
+      "promptText": "sapphire blue"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o19",
+      "label": "mustard yellow",
+      "promptText": "mustard yellow"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o20",
+      "label": "sage green",
+      "promptText": "sage green"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o21",
+      "label": "ivory",
+      "promptText": "ivory"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o22",
+      "label": "chocolate brown",
+      "promptText": "chocolate brown"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o23",
+      "label": "oxblood",
+      "promptText": "oxblood"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o24",
+      "label": "powder blue",
+      "promptText": "powder blue"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o25",
+      "label": "hot pink",
+      "promptText": "hot pink"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o26",
+      "label": "orange",
+      "promptText": "orange"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o27",
+      "label": "turquoise",
+      "promptText": "turquoise"
+    },
+    {
+      "sectionKey": "topc",
+      "id": "o28",
+      "label": "navy and white",
+      "promptText": "navy and white"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o1",
+      "label": "black",
+      "promptText": "black"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o2",
+      "label": "white",
+      "promptText": "white"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o3",
+      "label": "classic red",
+      "promptText": "classic red"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o4",
+      "label": "navy blue",
+      "promptText": "navy blue"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o5",
+      "label": "emerald green",
+      "promptText": "emerald green"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o6",
+      "label": "burgundy",
+      "promptText": "burgundy"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o7",
+      "label": "blush pink",
+      "promptText": "blush pink"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o8",
+      "label": "cobalt blue",
+      "promptText": "cobalt blue"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o9",
+      "label": "champagne gold",
+      "promptText": "champagne gold"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o10",
+      "label": "lavender",
+      "promptText": "lavender"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o11",
+      "label": "silver",
+      "promptText": "silver"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o12",
+      "label": "black and gold",
+      "promptText": "black and gold"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o13",
+      "label": "coral",
+      "promptText": "coral"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o14",
+      "label": "deep plum",
+      "promptText": "deep plum"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o15",
+      "label": "dusty rose",
+      "promptText": "dusty rose"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o16",
+      "label": "forest green",
+      "promptText": "forest green"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o17",
+      "label": "teal",
+      "promptText": "teal"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o18",
+      "label": "sapphire blue",
+      "promptText": "sapphire blue"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o19",
+      "label": "mustard yellow",
+      "promptText": "mustard yellow"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o20",
+      "label": "sage green",
+      "promptText": "sage green"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o21",
+      "label": "ivory",
+      "promptText": "ivory"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o22",
+      "label": "chocolate brown",
+      "promptText": "chocolate brown"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o23",
+      "label": "oxblood",
+      "promptText": "oxblood"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o24",
+      "label": "powder blue",
+      "promptText": "powder blue"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o25",
+      "label": "hot pink",
+      "promptText": "hot pink"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o26",
+      "label": "orange",
+      "promptText": "orange"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o27",
+      "label": "turquoise",
+      "promptText": "turquoise"
+    },
+    {
+      "sectionKey": "botc",
+      "id": "o28",
+      "label": "navy and white",
+      "promptText": "navy and white"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o1",
+      "label": "Tennis skirt",
+      "promptText": "a pleated tennis mini skirt"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o2",
+      "label": "Mini skirt",
+      "promptText": "a high-waisted mini skirt"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o3",
+      "label": "Pleated skirt",
+      "promptText": "a high-waisted pleated mini skirt"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o4",
+      "label": "Ruffle skirt",
+      "promptText": "a three-tiered ruffle mini skirt"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o5",
+      "label": "Pencil skirt",
+      "promptText": "a fitted pencil skirt"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o6",
+      "label": "Sarong",
+      "promptText": "a sheer sarong tied at the hip"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o7",
+      "label": "Denim shorts",
+      "promptText": "high-waisted denim shorts"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o8",
+      "label": "Biker shorts",
+      "promptText": "fitted biker shorts"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o9",
+      "label": "Leggings",
+      "promptText": "high-waisted leggings"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o10",
+      "label": "Wide-leg pants",
+      "promptText": "high-waisted wide-leg pants"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o11",
+      "label": "Lace briefs",
+      "promptText": "lace hipster briefs"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o12",
+      "label": "High-waist briefs",
+      "promptText": "high-waist briefs"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o13",
+      "label": "Bikini bottoms",
+      "promptText": "high-cut bikini bottoms"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o14",
+      "label": "Plazo",
+      "promptText": "wide-leg palazzo pants"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o15",
+      "label": "Jeans",
+      "promptText": "high-waisted straight jeans"
+    },
+    {
+      "sectionKey": "bot",
+      "id": "o16",
+      "label": "Cargo pants",
+      "promptText": "high-waisted cargo pants"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o1",
+      "label": "Lace",
+      "promptText": "delicate lace"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o2",
+      "label": "Satin",
+      "promptText": "glossy satin"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o3",
+      "label": "Silk",
+      "promptText": "fluid silk"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o4",
+      "label": "Velvet",
+      "promptText": "rich velvet"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o5",
+      "label": "Sequin",
+      "promptText": "sparkling sequins"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o6",
+      "label": "Sheer mesh",
+      "promptText": "sheer mesh"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o7",
+      "label": "Faux leather",
+      "promptText": "faux leather"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o8",
+      "label": "Cotton",
+      "promptText": "soft cotton"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o9",
+      "label": "Ribbed knit",
+      "promptText": "ribbed knit"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o10",
+      "label": "Chiffon",
+      "promptText": "flowing chiffon"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o11",
+      "label": "Tulle",
+      "promptText": "layered tulle"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o12",
+      "label": "Denim",
+      "promptText": "denim"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o13",
+      "label": "Liquid metallic",
+      "promptText": "liquid metallic fabric"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o14",
+      "label": "Floral print",
+      "promptText": "a floral print fabric"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o15",
+      "label": "Georgette",
+      "promptText": "flowing georgette"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o16",
+      "label": "Banarasi silk",
+      "promptText": "Banarasi silk with gold zari"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o17",
+      "label": "Chikankari",
+      "promptText": "white chikankari embroidery"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o18",
+      "label": "Brocade",
+      "promptText": "rich brocade"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o19",
+      "label": "Zari embroidery",
+      "promptText": "gold zari embroidery"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o20",
+      "label": "Bandhani",
+      "promptText": "a bandhani tie-dye print"
+    },
+    {
+      "sectionKey": "fab",
+      "id": "o21",
+      "label": "Linen",
+      "promptText": "breathable linen"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o1",
+      "label": "gold hoop earrings",
+      "promptText": "gold hoop earrings"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o2",
+      "label": "diamond drop earrings",
+      "promptText": "diamond drop earrings"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o3",
+      "label": "pearl earrings",
+      "promptText": "pearl earrings"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o4",
+      "label": "layered gold necklaces",
+      "promptText": "layered gold necklaces"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o5",
+      "label": "a delicate pendant necklace",
+      "promptText": "a delicate pendant necklace"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o6",
+      "label": "a choker",
+      "promptText": "a choker"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o7",
+      "label": "a gold body chain",
+      "promptText": "a gold body chain"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o8",
+      "label": "silver bracelets",
+      "promptText": "silver bracelets"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o9",
+      "label": "sunglasses pushed up on her head",
+      "promptText": "sunglasses pushed up on her head"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o10",
+      "label": "a hair ribbon",
+      "promptText": "a hair ribbon"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o11",
+      "label": "a small handbag",
+      "promptText": "a small handbag"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o12",
+      "label": "a statement ring",
+      "promptText": "a statement ring"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o13",
+      "label": "a thin watch",
+      "promptText": "a thin watch"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o14",
+      "label": "a gold anklet",
+      "promptText": "a gold anklet"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o15",
+      "label": "a wide-brim hat",
+      "promptText": "a wide-brim hat"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o16",
+      "label": "long satin gloves",
+      "promptText": "long satin gloves"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o17",
+      "label": "jhumka earrings",
+      "promptText": "jhumka earrings"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o18",
+      "label": "a maang tikka",
+      "promptText": "a maang tikka"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o19",
+      "label": "stacked glass bangles",
+      "promptText": "stacked glass bangles"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o20",
+      "label": "a gold kundan necklace",
+      "promptText": "a gold kundan necklace"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o21",
+      "label": "a small bindi",
+      "promptText": "a small bindi"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o22",
+      "label": "a nose stud",
+      "promptText": "a nose stud"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o23",
+      "label": "a sheer dupatta draped over one shoulder",
+      "promptText": "a sheer dupatta draped over one shoulder"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o24",
+      "label": "a potli bag",
+      "promptText": "a potli bag"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o25",
+      "label": "oversized sunglasses",
+      "promptText": "oversized sunglasses"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o26",
+      "label": "a leather handbag",
+      "promptText": "a leather handbag"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o27",
+      "label": "a silk scarf",
+      "promptText": "a silk scarf"
+    },
+    {
+      "sectionKey": "acc",
+      "id": "o28",
+      "label": "a beret",
+      "promptText": "a beret"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o1",
+      "label": "barefoot",
+      "promptText": "barefoot"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o2",
+      "label": "strappy heels",
+      "promptText": "strappy heels"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o3",
+      "label": "stiletto pumps",
+      "promptText": "stiletto pumps"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o4",
+      "label": "white sneakers",
+      "promptText": "white sneakers"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o5",
+      "label": "platform boots",
+      "promptText": "platform boots"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o6",
+      "label": "knee-high boots",
+      "promptText": "knee-high boots"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o7",
+      "label": "flat sandals",
+      "promptText": "flat sandals"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o8",
+      "label": "ballet flats",
+      "promptText": "ballet flats"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o9",
+      "label": "over-the-knee socks",
+      "promptText": "over-the-knee socks"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o10",
+      "label": "sheer stockings",
+      "promptText": "sheer stockings"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o11",
+      "label": "juttis",
+      "promptText": "juttis"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o12",
+      "label": "kolhapuri sandals",
+      "promptText": "kolhapuri sandals"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o13",
+      "label": "block heels",
+      "promptText": "block heels"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o14",
+      "label": "ankle boots",
+      "promptText": "ankle boots"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o15",
+      "label": "loafers",
+      "promptText": "loafers"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o16",
+      "label": "pointed-toe pumps",
+      "promptText": "pointed-toe pumps"
+    },
+    {
+      "sectionKey": "shoe",
+      "id": "o17",
+      "label": "chunky sneakers",
+      "promptText": "chunky sneakers"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o1",
+      "label": "Hand on hip",
+      "promptText": "front-facing, one hand on her hip, the other relaxed, confident gaze at the camera"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o2",
+      "label": "Hands in hair",
+      "promptText": "front-facing, one hand running through her hair, the other on her hip, chin lifted"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o3",
+      "label": "Power stance",
+      "promptText": "front-facing, feet apart in a power stance, shoulders back, fierce direct gaze"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o4",
+      "label": "Magazine cover",
+      "promptText": "front-facing magazine cover pose, one hand sweeping hair off her face, radiant smile"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o5",
+      "label": "Arms raised",
+      "promptText": "front-facing, both arms raised with hands behind her head, soft smile"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o6",
+      "label": "Walking forward",
+      "promptText": "walking toward the camera, arms swinging naturally, candid smile"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o7",
+      "label": "Hand at collarbone",
+      "promptText": "front-facing, one hand resting at her collarbone, poised elegant gaze"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o8",
+      "label": "Skirt flare",
+      "promptText": "front-facing, one hand lightly holding the side of her outfit, playful smile"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o9",
+      "label": "Arms crossed",
+      "promptText": "front-facing, arms crossed loosely, confident half-smile"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o10",
+      "label": "Hands clasped",
+      "promptText": "front-facing, hands lightly clasped in front of her waist, gentle smile"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o11",
+      "label": "Both hands on hips",
+      "promptText": "front-facing, both hands on her hips, weight on one leg"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o12",
+      "label": "S-curve",
+      "promptText": "front-facing in a strong S-curve, one hand on her hip, sultry gaze"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o13",
+      "label": "Hand at chin",
+      "promptText": "front-facing, one hand resting at her chin, relaxed expression"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o14",
+      "label": "Shading eyes",
+      "promptText": "front-facing, one arm raised shading her eyes playfully, laughing"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o15",
+      "label": "Over the shoulder",
+      "promptText": "three-quarter turn, looking back over her shoulder at the camera"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o16",
+      "label": "Hair toss",
+      "promptText": "front-facing, tossing her hair back, chin raised"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o17",
+      "label": "Sitting on a stool",
+      "promptText": "seated on a high stool facing the camera, legs crossed"
+    },
+    {
+      "sectionKey": "pose",
+      "id": "o18",
+      "label": "Mid-stride",
+      "promptText": "striding toward the camera with a fierce gaze"
+    },
+    {
+      "sectionKey": "ang",
+      "id": "o1",
+      "label": "Straight front",
+      "promptText": "straight-on front angle at eye level"
+    },
+    {
+      "sectionKey": "ang",
+      "id": "o2",
+      "label": "Slightly low",
+      "promptText": "front angle from slightly below, empowering"
+    },
+    {
+      "sectionKey": "ang",
+      "id": "o3",
+      "label": "Slightly high",
+      "promptText": "front angle from slightly above"
+    },
+    {
+      "sectionKey": "ang",
+      "id": "o4",
+      "label": "Three-quarter angle",
+      "promptText": "three-quarter angle toward the camera"
+    },
+    {
+      "sectionKey": "ang",
+      "id": "o5",
+      "label": "Side profile",
+      "promptText": "side profile"
+    },
+    {
+      "sectionKey": "ang",
+      "id": "o6",
+      "label": "Back view",
+      "promptText": "back view looking over her shoulder"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o1",
+      "label": "Studio: light grey",
+      "promptText": "a seamless solid warm light grey studio backdrop, clean and minimal, no props"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o2",
+      "label": "Studio: sand beige",
+      "promptText": "a seamless solid warm sand beige studio backdrop, clean and minimal, no props"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o3",
+      "label": "Studio: blush",
+      "promptText": "a seamless solid soft blush studio backdrop, clean and minimal, no props"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o4",
+      "label": "Studio: charcoal",
+      "promptText": "a seamless solid deep charcoal studio backdrop, clean and minimal, no props"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o5",
+      "label": "Studio: ivory",
+      "promptText": "a seamless solid warm ivory studio backdrop, clean and minimal, no props"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o6",
+      "label": "Studio: white",
+      "promptText": "a seamless pure white studio backdrop, clean and minimal, no props"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o7",
+      "label": "Tropical beach",
+      "promptText": "a tropical beach at golden hour with turquoise water and white sand, softly blurred"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o8",
+      "label": "Gala ballroom",
+      "promptText": "a grand gala ballroom with crystal chandeliers and marble floors, softly blurred"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o9",
+      "label": "Rooftop at night",
+      "promptText": "a rooftop at night with a city skyline and string lights, softly blurred"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o10",
+      "label": "Luxury hotel suite",
+      "promptText": "a luxury hotel suite with a floor-to-ceiling window and city view, softly blurred"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o11",
+      "label": "Palace staircase",
+      "promptText": "a gilded palace staircase with crystal chandeliers, softly blurred"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o12",
+      "label": "Red carpet",
+      "promptText": "a red carpet event entrance with soft camera flashes, softly blurred"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o13",
+      "label": "Flower garden",
+      "promptText": "a blooming flower garden in soft daylight, softly blurred"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o14",
+      "label": "Poolside",
+      "promptText": "a luxury poolside with white loungers and palm trees, softly blurred"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o15",
+      "label": "Desert dunes",
+      "promptText": "golden desert dunes at sunset, softly blurred"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o16",
+      "label": "Night city street",
+      "promptText": "a rainy neon-lit city street at night, softly blurred"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o17",
+      "label": "Cherry blossom park",
+      "promptText": "a park in full cherry blossom bloom, softly blurred"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o18",
+      "label": "Vintage boudoir",
+      "promptText": "a vintage boudoir with a velvet chaise and drapes, softly blurred"
+    },
+    {
+      "sectionKey": "bg",
+      "id": "o19",
+      "label": "Diwali lights",
+      "promptText": "a festive Diwali setting with glowing diyas and string lights, softly blurred"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o1",
+      "label": "Soft studio",
+      "promptText": "soft even studio lighting with a large diffused key light from the front and gentle fill"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o2",
+      "label": "Golden hour",
+      "promptText": "warm golden-hour sunlight from the front-left with soft fill and a gentle rim light"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o3",
+      "label": "Dramatic",
+      "promptText": "dramatic studio lighting with a strong key light and defined shadows"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o4",
+      "label": "Neon club",
+      "promptText": "moody club lighting with colourful neon rim light"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o5",
+      "label": "Warm festive",
+      "promptText": "warm festive lighting with golden bokeh"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o6",
+      "label": "Rim light",
+      "promptText": "a soft key light from the front with a glowing rim light"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o7",
+      "label": "Window light",
+      "promptText": "soft natural window light with gentle shadows"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o8",
+      "label": "Hard flash",
+      "promptText": "direct editorial flash with crisp shadows"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o9",
+      "label": "Sunset glow",
+      "promptText": "warm orange sunset light with a glowing rim"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o10",
+      "label": "Low-key moody",
+      "promptText": "moody low-key lighting with deep shadows"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o11",
+      "label": "High-key bright",
+      "promptText": "bright high-key lighting with minimal shadows"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o12",
+      "label": "Candlelit",
+      "promptText": "warm candlelit glow"
+    },
+    {
+      "sectionKey": "lt",
+      "id": "o13",
+      "label": "Beauty light",
+      "promptText": "butter-soft beauty lighting that flatters the skin"
+    },
+    {
+      "sectionKey": "sty",
+      "id": "o1",
+      "label": "Editorial",
+      "promptText": "tasteful editorial fashion style"
+    },
+    {
+      "sectionKey": "sty",
+      "id": "o2",
+      "label": "Glossy magazine",
+      "promptText": "glossy glamorous magazine style"
+    },
+    {
+      "sectionKey": "sty",
+      "id": "o3",
+      "label": "Cinematic",
+      "promptText": "cinematic rich colour grade"
+    },
+    {
+      "sectionKey": "sty",
+      "id": "o4",
+      "label": "Soft pastel",
+      "promptText": "soft pastel colour grade"
+    },
+    {
+      "sectionKey": "sty",
+      "id": "o5",
+      "label": "Film grain",
+      "promptText": "analog film look with subtle grain"
+    },
+    {
+      "sectionKey": "sty",
+      "id": "o6",
+      "label": "Clean catalog",
+      "promptText": "clean bright catalog style"
+    },
+    {
+      "sectionKey": "sty",
+      "id": "o7",
+      "label": "Moody dark",
+      "promptText": "moody dark high-contrast style"
+    },
+    {
+      "sectionKey": "sty",
+      "id": "o8",
+      "label": "Black and white",
+      "promptText": "fine-art black and white"
+    },
+    {
+      "sectionKey": "ln",
+      "id": "o1",
+      "label": "85mm f/4 (sharp)",
+      "promptText": "an 85mm lens at f/4"
+    },
+    {
+      "sectionKey": "ln",
+      "id": "o2",
+      "label": "85mm f/2 (soft background)",
+      "promptText": "an 85mm lens at f/2"
+    },
+    {
+      "sectionKey": "ln",
+      "id": "o3",
+      "label": "50mm f/2.8",
+      "promptText": "a 50mm lens at f/2.8"
+    },
+    {
+      "sectionKey": "ln",
+      "id": "o4",
+      "label": "35mm f/2.8",
+      "promptText": "a 35mm lens at f/2.8"
+    },
+    {
+      "sectionKey": "ln",
+      "id": "o5",
+      "label": "105mm portrait",
+      "promptText": "a 105mm portrait lens at f/2.8"
+    },
+    {
+      "sectionKey": "fr",
+      "id": "o1",
+      "label": "Head to mid-thigh",
+      "promptText": "framed from head to mid-thigh"
+    },
+    {
+      "sectionKey": "fr",
+      "id": "o2",
+      "label": "3/4 body (head to knees)",
+      "promptText": "three-quarter body framing from head to knees"
+    },
+    {
+      "sectionKey": "fr",
+      "id": "o3",
+      "label": "Full body",
+      "promptText": "full-body framing"
+    },
+    {
+      "sectionKey": "fr",
+      "id": "o4",
+      "label": "Portrait (shoulders up)",
+      "promptText": "close portrait framing from head to chest"
+    },
+    {
+      "sectionKey": "fr",
+      "id": "o5",
+      "label": "Waist up",
+      "promptText": "framed from head to waist"
+    },
+    {
+      "sectionKey": "fr",
+      "id": "o6",
+      "label": "Head to hips",
+      "promptText": "framed from head to hips"
+    },
+    {
+      "sectionKey": "fr",
+      "id": "o7",
+      "label": "Close-up face",
+      "promptText": "tight close-up framing of the face"
+    },
+    {
+      "sectionKey": "fr",
+      "id": "o8",
+      "label": "Full body wide",
+      "promptText": "wide full-body framing with space around her"
+    },
+    {
+      "sectionKey": "ar",
+      "id": "o1",
+      "label": "3:4",
+      "promptText": "3:4"
+    },
+    {
+      "sectionKey": "ar",
+      "id": "o2",
+      "label": "4:5",
+      "promptText": "4:5"
+    },
+    {
+      "sectionKey": "ar",
+      "id": "o3",
+      "label": "9:16",
+      "promptText": "9:16"
+    },
+    {
+      "sectionKey": "ar",
+      "id": "o4",
+      "label": "1:1",
+      "promptText": "1:1"
+    },
+    {
+      "sectionKey": "ar",
+      "id": "o5",
+      "label": "16:9",
+      "promptText": "16:9"
+    },
+    {
+      "sectionKey": "ar",
+      "id": "o6",
+      "label": "2:3",
+      "promptText": "2:3"
+    },
+    {
+      "sectionKey": "ar",
+      "id": "o7",
+      "label": "3:2",
+      "promptText": "3:2"
+    },
+    {
+      "sectionKey": "ar",
+      "id": "o8",
+      "label": "4:3",
+      "promptText": "4:3"
+    }
+  ],
+  "rules": [
+    {
+      "id": "outfit-type-visibility",
+      "kind": "visibility",
+      "description": "Mix and match shows top/top colour/bottom/bottom colour and hides outfit/outfit colour; other types do the reverse."
+    },
+    {
+      "id": "outfit-filter",
+      "kind": "filter",
+      "description": "Outfit options are filtered by their group matching the selected outfit type; no type shows all."
+    },
+    {
+      "id": "type-allowed-lists",
+      "kind": "allowedLists",
+      "description": "Starter allowed lists are editable in Developer mode; this initial build applies outfit filtering and mix visibility."
+    }
+  ]
+}
